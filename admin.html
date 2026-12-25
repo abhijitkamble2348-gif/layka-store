@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - LAYKA</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">LAYKA <span class="admin-badge">ADMIN</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+
+  <h1>Admin Dashboard</h1>
+  <h2>Manage buyers, orders, and delivery status</h2>
+
+  <div class="admin-wrapper">
+
+    <!-- Summary Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>Total Buyers</h3>
+        <p id="stat-buyers">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Orders</h3>
+        <p id="stat-orders">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Revenue</h3>
+        <p id="stat-revenue">₹0</p>
+      </div>
+    </div>
+
+    <!-- Orders Table -->
+    <div class="admin-section">
+      <h3>All Orders</h3>
+
+      <div class="admin-controls">
+        <input
+          type="text"
+          id="admin-search"
+          placeholder="Search by Order ID, buyer name, or product..."
+          oninput="loadAdminDashboard()"
+        >
+        <select id="admin-status-filter" onchange="loadAdminDashboard()">
+          <option value="All">All Statuses</option>
+          <option value="Order Placed">Order Placed</option>
+          <option value="Packed">Packed</option>
+          <option value="Shipped">Shipped</option>
+          <option value="Delivered">Delivered</option>
+        </select>
+      </div>
+
+      <div class="table-responsive">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Buyer</th>
+              <th>Phone / Address</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="admin-orders-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Registered Buyers Table -->
+    <div class="admin-section">
+      <h3>Registered Buyers</h3>
+      <div class="table-responsive">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Delivery Address</th>
+              <th>Orders Placed</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="admin-buyers-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="admin.js"></script>
+  <script src="navbar.js"></script>
+
+</body>
+
+</html>

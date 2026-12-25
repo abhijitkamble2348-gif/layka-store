@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - LAYKA</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Use code <strong>LAYKA10</strong> for 10% off your first order &bull; Free shipping across India
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">LAYKA</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+  </nav>
+
+  <h1>My Account</h1>
+  <h2>Manage your delivery address and track your orders</h2>
+
+  <div class="profile-wrapper">
+
+    <!-- Logged Out View: Signup / Login -->
+    <div id="auth-section">
+      <div class="auth-tabs">
+        <button type="button" class="tab-btn active" onclick="switchTab('login')">Login</button>
+        <button type="button" class="tab-btn" onclick="switchTab('signup')">Create Profile</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="profile-form">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="Enter your email" required>
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required>
+
+        <button type="submit" class="primary-btn">Login</button>
+        <p id="login-msg" class="status-msg"></p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signup-form" class="profile-form" style="display: none;">
+        <label for="signup-name">Full Name</label>
+        <input type="text" id="signup-name" placeholder="Full Name" required>
+
+        <label for="signup-phone">Phone Number</label>
+        <input type="tel" id="signup-phone" placeholder="+91 98765 43210" required>
+
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" placeholder="you@example.com" required>
+
+        <label for="signup-address">Delivery Address</label>
+        <textarea id="signup-address" rows="3" placeholder="Flat/House No, Street, City, Pincode" required></textarea>
+
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" placeholder="Create a password" required>
+
+        <button type="submit" class="primary-btn">Create Profile</button>
+        <p id="signup-msg" class="status-msg"></p>
+      </form>
+    </div>
+
+    <!-- Logged In View: Profile + Orders -->
+    <div id="dashboard-section" style="display: none;">
+      <div class="profile-header">
+        <div>
+          <p style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #B5835A; margin-bottom: 4px;">
+            LAYKA Member
+          </p>
+          <h3 id="user-name-display" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; color: #1A1A1A;">
+            Buyer Name
+          </h3>
+          <p id="user-email-display" style="font-size: 14px; color: #6B6560;">email@example.com</p>
+        </div>
+        <button type="button" class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="info-card">
+        <h4 style="font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #B5835A; margin-bottom: 8px;">
+          Delivery Details
+        </h4>
+        <p><strong>Phone:</strong> <span id="user-phone-display"></span></p>
+        <p><strong>Address:</strong> <span id="user-address-display"></span></p>
+      </div>
+
+      <div class="orders-section">
+        <h4 style="font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #B5835A; margin-bottom: 10px;">
+          My Orders
+        </h4>
+        <div id="orders-list">
+          <p class="empty-orders">No orders placed yet.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="logo footer-logo">LAYKA</div>
+        <p class="footer-desc">Makeup and skincare made for every shade and every mood.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Contact Form</a></li>
+          <li><a href="mailto:support@laykastore.com">support@laykastore.com</a></li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LAYKA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="profile.js"></script>
+  <script src="navbar.js"></script>
+</body>
+
+</html>

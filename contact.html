@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - LAYKA</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+  <div class="announcement-bar">
+    Use code <strong>LAYKA10</strong> for 10% off your first order &bull; Free shipping across India
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">LAYKA</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+  </nav>
+
+  <h1>Contact Us</h1>
+  <h2>We’re here to help with skincare routines, orders, and support</h2>
+
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p>Have a question about our formulas, shipping, or an existing order? Reach out to the LAYKA team anytime.</p>
+
+      <div class="info-item">
+        <strong>Email</strong>
+        <span>support@laykastore.com</span>
+      </div>
+      <div class="info-item">
+        <strong>Phone / WhatsApp</strong>
+        <span>+91 98765 43210</span>
+      </div>
+      <div class="info-item">
+        <strong>Hours</strong>
+        <span>Mon – Sat, 10:00 AM – 7:00 PM IST</span>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-status').textContent = 'Thank you! Your message has been sent.'; this.reset();">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required placeholder="Your name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" required placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" required placeholder="How can we help you?"></textarea>
+
+      <button type="submit" class="send-btn">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </div>
+
+  <script src="navbar.js"></script>
+
+</body>
+
+</html>
